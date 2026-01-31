@@ -4,7 +4,7 @@ A no-API, multimodal data acquisition tool that automatically fetches, filters, 
 
 Built to support computer vision dataset creation for automotive AI use cases such as classification, detection, and visual search.
 
-To open project, click below 👇
+To open project, click on
 https://colab.research.google.com/drive/1_5PxOrGbsYJYdYO_qknxfdscarchQXAG?usp=sharing
 
 
